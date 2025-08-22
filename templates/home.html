@@ -1,0 +1,314 @@
+<!-- templates/home.html -->
+{% extends "base.html" %}
+{% block title %}
+Home
+{% endblock %}
+
+
+{% block content %}
+<div class="header-image">
+    <img src="{{ url_for('static', filename='image/homesun.jpg') }}" alt="Meditation Image" style="width:100%;height:auto;">
+    <a href="{{ url_for('therapy') }}">
+        <button class="join-btn">Join Now</button>
+    </a>
+</div>
+
+<h2 style="text-align:center;">What DEE PLUS Stands For</h2>
+<div style="display:flex;justify-content:center;">
+    <div style="flex:1;padding:10px;">
+        <p>M &nbsp;&nbsp;Mindfulness<br>
+        E &nbsp;&nbsp;Equanimity<br>
+        D &nbsp;&nbsp;Discipline<br>
+        I &nbsp;&nbsp;Inner Peace<br>
+        T &nbsp;&nbsp;Tranquility<br>
+        A &nbsp;&nbsp;Awareness<br>
+        T &nbsp;&nbsp;Transformation<br>
+        I &nbsp;&nbsp;Intention<br>
+        O &nbsp;&nbsp;Observation<br>
+        N &nbsp;&nbsp;Now</p>
+    </div>
+    <div style="flex:1;padding:10px;">
+        <img src="{{ url_for('static', filename='image/homeyoga.jpg') }}" alt="Meditation Icon" style="width:100px;">
+        <h3>In Therapy Helps With</h3>
+        <ul>
+            <li>Reducing stress and anxiety</li>
+            <li>Enhancing focus and clarity</li>
+            <li>Improving emotional regulation</li>
+            <li>Promoting self-awareness</li>
+        </ul>
+    </div>
+</div>
+
+<div class="clinic-section" style="background:#e2f7e6;padding:15px;margin-top:20px;display:flex;align-items:center;">
+    <!-- Left side image -->
+    <img src="{{ url_for('static', filename='image/homehand.jpg') }}" 
+         alt="Clinic Team" 
+         style="width:180px;height:auto;border-radius:8px;margin-right:20px;">
+    <!-- Right side content -->
+    <div style="flex:1;">
+        <h3>Welcome To <span style="color:purple;">Private Psychiatry & Therapy Clinic</span></h3>
+        <p>
+            A specialized healthcare facility offering confidential, personalized mental health services, including psychiatric evaluations, medication management, and psychotherapy. Discreet, compassionate care for emotional, behavioral, or psychological challenges.
+        </p>
+        <a href="{{ url_for('contact') }}">
+            <button class="meet-btn">Meet Our Team</button>
+        </a> 
+        <div style="display:flex;justify-content:space-around;margin-top:15px;">
+            <span><b>1586</b><br>Session Per Year</span>
+            <span><b>20</b><br>Year Experience</span>
+            <span><b>5000+</b><br>Successful Therapy</span>
+            <span><b>18</b><br>Specialist in Our team</span>
+        </div>
+    </div>
+</div>
+
+<h2 style="text-align:center; color:purple; margin-top:40px;">Our Services</h2>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin-bottom:32px;">
+    <!-- Individual Therapy -->
+    <a href="" style="text-decoration:none;">
+        <div style="width:210px; height:210px; border:2px solid #ccc; border-radius:16px; padding:16px; box-sizing:border-box; background:#fff; display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+                <img src="{{ url_for('static', filename='image/youngwoman.jpg') }}" 
+                
+                 alt="Individual Therapy" style="width:100%; height:100px; object-fit:cover; border-radius:12px;"></div>
+            <div style="font-weight:bold; margin-top:8px;">Individual Therapy</div>
+            <div style="display:flex; align-items:center; justify-content:space-between;">
+                <span style="color:#339dbd;">Read more</span>
+                <span style="font-size:28px;">&#128100;</span>
+            </div>
+        </div>
+    </a>
+    <!-- Couples Therapy -->
+    <a href="" style="text-decoration:none;">
+        <div style="width:210px; height:210px; border:2px solid #ccc; border-radius:16px; padding:16px; box-sizing:border-box; background:#6d62b6; color:#fff; display:flex; flex-direction:column; justify-content:space-between;">
+            <div style="height:100px;"></div>
+            <div style="font-weight:bold;">Couples Therapy</div>
+            <div style="display:flex; align-items:center; justify-content:space-between;">
+                <span style="color:#add2df;">Read more</span>
+                <span style="font-size:28px;">&#128107;</span>
+            </div>
+        </div>
+    </a>
+    <!-- Group Therapy -->
+    <a href="" style="text-decoration:none;">
+        <div style="width:210px; height:210px; border:2px solid #ccc; border-radius:16px; padding:16px; box-sizing:border-box; background:#fff; display:flex; flex-direction:column; justify-content:space-between;">
+            <div style="height:100px; display:flex; align-items:center; justify-content:center;">
+                <span style="font-size:48px;">&#128101;</span>
+            </div>
+            <div style="font-weight:bold;">Group Therapy</div>
+            <div style="display:flex; align-items:center; justify-content:space-between;">
+                <span style="color:#339dbd;">Read more</span>
+                <span style="font-size:28px;">&#128101;</span>
+            </div>
+        </div>
+    </a>
+    <!-- Family Therapy -->
+    <a href="{{ url_for('therapy') }}" style="text-decoration:none;">
+        <div style="width:210px; height:210px; border:2px solid #ccc; border-radius:16px; padding:16px; box-sizing:border-box; background:#fff; display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+                
+                <img src="{{ url_for('static', filename='image/youngdaughter.jpg') }}" 
+                alt="Family Therapy" style="width:100%; height:100px; object-fit:cover; border-radius:12px;"></div>
+            <div style="font-weight:bold; margin-top:8px;">Family Therapy</div>
+            <div style="display:flex; align-items:center; justify-content:space-between;">
+                <span style="color:#339dbd;">Read more</span>
+                <span style="font-size:28px;">&#128106;</span>
+            </div>
+        </div>
+    </a>
+    <!-- Group Therapy (with people image) -->
+    <a href="" sty-le="text-decoration:none;">
+        <div style="width:210px; height:210px; border:2px solid #ccc; border-radius:16px; padding:16px; box-sizing:border-box; background:#fff; display:flex; flex-direction:column; justify-content:space-between;">
+            <div>
+                <img src="{{ url_for('static', filename='image/group.jpg') }}"  alt="Group People Therapy" style="width:100%; height:100px; object-fit:cover; border-radius:12px;"></div>
+            <div style="font-weight:bold; margin-top:8px;">Group Therapy</div>
+            <div style="display:flex; align-items:center; justify-content:space-between;">
+                <span style="color:#339dbd;">Read more</span>
+                <span style="font-size:28px;">&#128101;</span>
+            </div>
+        </div>
+    </a>
+    <!-- Online Therapy -->
+    <a href="" style="text-decoration:none;">
+        <div style="width:210px; height:210px; border:2px solid #ccc; border-radius:16px; padding:16px; box-sizing:border-box; background:#fff; display:flex; flex-direction:column; justify-content:space-between;">
+            <div style="height:100px; display:flex; align-items:center; justify-content:center;">
+                <span style="font-size:48px;">&#128187;</span>
+            </div>
+            <div style="font-weight:bold;">Online Therapy</div>
+            <div style="display:flex; align-items:center; justify-content:space-between;">
+                <span style="color:#339dbd;">Read more</span>
+                <span style="font-size:28px;">&#128187;</span>
+            </div>
+        </div>
+    </a>
+</div>
+
+<!-- Testimonials Section -->
+<div style="width:100%; background:linear-gradient(180deg,#cdf5d9 50%,#f8f1fa 100%); padding:36px 0 28px 0; text-align:center; margin-top:40px;">
+    <div>Testimonials</div>
+    <h2 style="color:purple; font-size:2rem; margin-bottom:18px;">What Our Clients Says</h2>
+    <div style="display:flex; align-items:center; justify-content:space-between; max-width:800px; margin:0 auto;">
+        <span style="font-size:36px; cursor:pointer;">&#8592;</span>
+        <img src="{{ url_for('static', filename='image/group.jpg') }}" alt="Client 1" style="width:48px; height:48px; border-radius:50%; object-fit:cover;">
+        <span style="font-size:36px; cursor:pointer;">&#8594;</span>
+    </div>
+    <!-- Dot Navigation -->
+    <div style="margin-top:30px; display:flex; justify-content:center; gap:20px;">
+        <div style="width:48px; height:8px; background:#ab74ed; border-radius:5px;"></div>
+        <div style="width:28px; height:8px; background:#d2bafc; border-radius:5px;"></div>
+        <div style="width:28px; height:8px; background:#d2bafc; border-radius:5px;"></div>
+        <div style="width:28px; height:8px; background:#d2bafc; border-radius:5px;"></div>
+    </div>
+</div>
+
+<!-- Our Team Section -->
+<div style="margin-top:32px; text-align:center;">
+    <div style="font-size:1.2rem;">Meet Our Therapist</div>
+    <h2 style="color:purple; font-size:2rem;">Our Team</h2>
+    <div style="display:flex; align-items:center; justify-content:center; gap:18px; margin-top:16px;">
+        <!-- Team Member 1 -->
+        <div style="background:#eaffea; border-radius:16px; width:140px; padding:10px 0;">
+            <img src="{{ url_for('static', filename='image/team1.jpg') }}" alt="JansiMerry" style="width:90px; height:90px; border-radius:10px; object-fit:cover;">
+            <div style="font-weight:bold; margin-top:8px;">JansiMerry</div>
+            <div style="font-size:0.9rem;">Clinical Director / Psychologist</div>
+        </div>
+        <!-- Team Member 2 -->
+        <div style="background:#f4ffea; border-radius:16px; width:140px; padding:10px 0;">
+            <img src="{{ url_for('static', filename='image/team2.jpg') }}" alt="Rizza" style="width:90px; height:90px; border-radius:10px; object-fit:cover;">
+            <div style="font-weight:bold; margin-top:8px;">Rizza</div>
+            <div style="font-size:0.9rem;">Psychologist</div>
+        </div>
+        <!-- Team Member 3 -->
+        <div style="background:#eaffea; border-radius:16px; width:140px; padding:10px 0;">
+            <img src="{{ url_for('static', filename='image/team3.jpg') }}" alt="John Smith" style="width:90px; height:90px; border-radius:10px; object-fit:cover;">
+            <div style="font-weight:bold; margin-top:8px;">john Smith</div>
+            <div style="font-size:0.9rem;">Clinical Director / Psychologist</div>
+        </div>
+        <!-- Team Member 4 -->
+        <div style="background:#eaffea; border-radius:16px; width:140px; padding:10px 0;">
+            <img src="{{ url_for('static', filename='image/team4.jpg') }}" alt="Brady John" style="width:90px; height:90px; border-radius:10px; object-fit:cover;">
+            <div style="font-weight:bold; margin-top:8px;">Brady John</div>
+            <div style="font-size:0.9rem;">Psychologist</div>
+        </div>
+        <!-- Next/Prev Arrows -->
+        <div style="display:flex; flex-direction:column; justify-content:center; gap:12px; margin-left:10px;">
+            <span style="background:#eaffea; border-radius:50%; padding:8px; font-size:1.6rem; cursor:pointer;">&#8592;</span>
+            <span style="background:#eaffea; border-radius:50%; padding:8px; font-size:1.6rem; cursor:pointer;">&#8594;</span>
+        </div>
+    </div>
+    <!-- Purple dot navigation for team section -->
+    <div style="margin-top:12px; display:flex; justify-content:center; gap:8px;">
+        <div style="width:24px; height:6px; background:#ab74ed; border-radius:3px;"></div>
+        <div style="width:12px; height:6px; background:#d2bafc; border-radius:3px;"></div>
+        <div style="width:12px; height:6px; background:#d2bafc; border-radius:3px;"></div>
+        <div style="width:12px; height:6px; background:#d2bafc; border-radius:3px;"></div>
+    </div>
+</div>
+
+<!-- Latest Articles Section -->
+<div style="text-align:center; margin-top:34px;">
+    <div style="color:gray; font-size:1rem;">From the Blog</div>
+    <h2 style="color:purple; font-size:2rem;">Latest Articles</h2>
+    <div style="display:flex; justify-content:center; gap:22px; margin-top:22px;">
+        <!-- Article 1 -->
+        <div style="background:#eaffea; border-radius:16px; width:210px; padding:10px 0; box-shadow:0 4px 18px #eaffea;">
+            <img src="{{ url_for('static', filename='image/la.jpg') }}" alt="Article 1" style="width:200px; height:100px; border-radius:8px; object-fit:cover;">
+            <div style="background:#b7ffe2; border-radius:7px; padding:4px 12px; display:inline-block; margin-top:10px; font-size:0.87rem;">News | April 21 2025</div>
+            <div style="font-weight:bold; margin:10px 0 3px 0;">Therapy Isn’t Just for Crisis—Here’s Why It Matters Every Day</div>
+            <div><a href="" style="color:#339dbd;">Read more</a></div>
+        </div>
+        <!-- Article 2 -->
+        <div style="background:#eaffea; border-radius:16px; width:210px; padding:10px 0; box-shadow:0 4px 18px #eaffea;">
+            <img src="{{ url_for('static', filename='image/laa.jpeg') }}" alt="Article 2" style="width:200px; height:100px; border-radius:8px; object-fit:cover;">
+            <div style="background:#b7ffe2; border-radius:7px; padding:4px 12px; display:inline-block; margin-top:10px; font-size:0.87rem;">News | April 14 2025</div>
+            <div style="font-weight:bold; margin:10px 0 3px 0;">Can Online Therapy Be as Effective? Here’s What Research Says</div>
+            <div><a href="" style="color:#339dbd;">Read more</a></div>
+        </div>
+        <!-- Article 3 -->
+        <div style="background:#eaffea; border-radius:16px; width:210px; padding:10px 0; box-shadow:0 4px 18px #eaffea;">
+            <img src="{{ url_for('static', filename='image/laaa.jpg') }}" alt="Article 3" style="width:200px; height:100px; border-radius:8px; object-fit:cover;">
+            <div style="background:#b7ffe2; border-radius:7px; padding:4px 12px; display:inline-block; margin-top:10px; font-size:0.87rem;">News | April 02 2025</div>
+            <div style="font-weight:bold; margin:10px 0 3px 0;">Breaking the Stigma: Why Seeing a Therapist Is a Strength</div>
+            <div><a href="" style="color:#339dbd;">Read more</a></div>
+        </div>
+    </div>
+</div>
+
+<!-- FAQ Section -->
+<div style="background:#faecec; padding:38px 0;">
+    <h2 style="color:purple; text-align:center; margin-bottom:28px;">FAQs</h2>
+    <div style="max-width:760px; margin:0 auto;">
+        <!-- FAQ Item 1 (Open) -->
+        <div style="border-bottom:1.5px solid #6a4c65; padding:16px 0;">
+            <div onclick="toggleFaq(this)" style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+                <span style="font-weight:bold; font-size:1.05rem;">1. How do I know if I need therapy?</span>
+                <span style="font-size:2rem;">−</span>
+            </div>
+            <div style="padding-left:10px; margin-top:7px; font-size:1.06rem;">
+                If you're feeling overwhelmed, anxious, low, or stuck—or simply want to better understand yourself—therapy can help. You don’t need a crisis to benefit from mental health support.
+            </div>
+        </div>
+        <!-- FAQ Item 2 -->
+        <div style="border-bottom:1.5px solid #6a4c65; padding:16px 0;">
+            <div onclick="toggleFaq(this)" style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+                <span style="font-weight:bold; font-size:1.05rem;">2. What is mental wellness?</span>
+                <span style="font-size:2rem;">+</span>
+            </div>
+            <div style="display:none; padding-left:10px; margin-top:7px; font-size:1.06rem;">
+                Mental wellness means maintaining a state of well-being, managing stress, building resilience, and nurturing positive thoughts and behaviors for overall emotional and psychological health.
+            </div>
+        </div>
+        <!-- FAQ Item 3 -->
+        <div style="border-bottom:1.5px solid #6a4c65; padding:16px 0;">
+            <div onclick="toggleFaq(this)" style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+                <span style="font-weight:bold; font-size:1.05rem;">3. What types of therapy do you offer?</span>
+                <span style="font-size:2rem;">+</span>
+            </div>
+            <div style="display:none; padding-left:10px; margin-top:7px; font-size:1.06rem;">
+                We offer individual, couples, group, and family therapy, as well as online therapy options tailored to meet different needs.
+            </div>
+        </div>
+        <!-- FAQ Item 4 -->
+        <div style="border-bottom:1.5px solid #6a4c65; padding:16px 0;">
+            <div onclick="toggleFaq(this)" style="display:flex; align-items:center; justify-content:space-between; cursor:pointer;">
+                <span style="font-weight:bold; font-size:1.05rem;">4. What can I expect in a therapy session?</span>
+                <span style="font-size:2rem;">+</span>
+            </div>
+            <div style="display:none; padding-left:10px; margin-top:7px; font-size:1.06rem;">
+                Therapy sessions provide a safe, confidential space to discuss your concerns, work on goals, and develop coping strategies with the guidance of a trained therapist.
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+function toggleFaq(headerDiv) {
+    var answerDiv = headerDiv.parentElement.querySelector('div[style*="display:none"]');
+    // Reset all states
+    document.querySelectorAll('.faq-open').forEach(function(openItem){
+        openItem.style.display='none';
+    });
+    document.querySelectorAll('.faq-toggle').forEach(function(toggle){
+        toggle.innerHTML='+';
+    });
+
+    // Handle this FAQ
+    if (answerDiv && answerDiv.style.display === 'none') {
+        answerDiv.style.display = 'block';
+        headerDiv.querySelector('span:last-child').innerHTML = '−';
+    } else if(answerDiv) {
+        answerDiv.style.display = 'none';
+        headerDiv.querySelector('span:last-child').innerHTML = '+';
+    }
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+{% endblock %}

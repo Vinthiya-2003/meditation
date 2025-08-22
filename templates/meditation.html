@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}Meditation - Dee Plus{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+
+  <!-- Page Title -->
+  <h2 class="text-center text-purple mb-4">Meditation</h2>
+
+  <!-- Free Trial Button -->
+  <div class="text-center mb-4">
+    <a href="{{ url_for('trial') }}" class="btn btn-dark btn-lg">Start Your Free Trial</a>
+  </div>
+
+  <!-- Featured Meditation -->
+  <div class="text-center">
+    <h5 class="text-muted">Featured Meditation</h5>
+    <h3 class="fw-bold text-purple">Sleep Meditation</h3>
+
+    <!-- Card with image & overlay -->
+    <div class="card mx-auto my-4 shadow-lg" style="max-width: 400px;">
+      <div class="position-relative">
+         <img src="{{ url_for('static', filename='image/team1.jpg') }}" class="card-img-top" alt="Meditation">
+
+        <!-- Overlay -->
+        <div class="card-img-overlay d-flex flex-column justify-content-end bg-light bg-opacity-75 text-center rounded">
+          <button class="btn btn-sm btn-purple rounded-circle mx-auto mb-2">▶</button>
+          <p class="mb-1 fw-semibold">Soothe Anxiety to Sleep</p>
+          <input type="range" class="form-range" min="0" max="30" value="0">
+          <div class="d-flex justify-content-between small">
+            <span>0:00</span>
+            <span>30:00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Free Trial Button Again -->
+    <a href="{{ url_for('trial') }}" class="btn btn-dark btn-lg">Start Your Free Trial</a>
+  </div>
+
+  <!-- Daily Themes -->
+  <div class="daily-themes mt-5">
+    <h3 class="text-center text-purple mb-4">Daily Themes (5–10 minutes each)</h3>
+    <ul class="list-group list-group-flush mx-auto" style="max-width: 650px;">
+      <li class="list-group-item">
+        <b>Day 1 – Gratitude:</b> Focus on 3 things you’re thankful for. Feel the warmth they bring.
+      </li>
+      <li class="list-group-item">
+        <b>Day 2 – Loving-Kindness:</b> Silently repeat: “May I be happy. May others be happy.”
+      </li>
+      <li class="list-group-item">
+        <b>Day 3 – Present Moment Joy:</b> Mindfully notice small joys—breath, light, sound—with full attention.
+      </li>
+      <li class="list-group-item">
+        <b>Day 4 – Smile Meditation:</b> Gently smile while breathing slowly. Let the feeling of ease spread.
+      </li>
+      <li class="list-group-item">
+        <b>Day 5 – Positive Memories:</b> Recall a joyful moment. Re-experience it with all your senses.
+      </li>
+      <li class="list-group-item">
+        <b>Day 6 – Self-Compassion:</b> Send kindness to yourself. Affirm: “I am enough. I deserve joy.”
+      </li>
+      <li class="list-group-item">
+        <b>Day 7 – Intentional Joy:</b> Visualize a joyful life. Imagine waking up smiling, living freely.
+      </li>
+    </ul>
+  </div>
+
+</div>
+{% endblock %}

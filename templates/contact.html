@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}Contact DEE PLUS{% endblock %}
+{% block content %}
+
+<div style="background:#faecec; padding:32px 0;">
+    <div style="max-width:800px; margin:0 auto;">
+        <!-- Top image and message -->
+        <div style="text-align:center;">
+            <img src="{{ url_for('static', filename='image/contact.jpg') }}" 
+                 alt="Contact Banner" 
+                 style="width:420px; max-width:100%; border-radius:8px; object-fit:cover;">
+            <div style="margin-top:22px; font-size:1.28rem; font-style:italic; color:#232323;">
+                “Reach out — we’re here to help you find your inner peace.”
+            </div>
+        </div>
+        <!-- Layout row: left address/info, right contact form -->
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; margin-top:32px;">
+            <!-- Left side: Address and details -->
+            <div style="flex:1; min-width:260px; font-size:1rem;">
+                <h2 style="margin-bottom:12px; text-align:center;">Contact DEE PLUS</h2>
+                <div>
+                    <b>Address:</b><br>
+                    6, Hethendran Street,<br>
+                    Kongu Nagar,<br>
+                    Karur - 26<br>
+                    <b>Mobile No:</b><br>
+                    +9532 32556<br>
+                    <b>E-Mail Id:</b><br>
+                    deepluswell@gmail.com<br>
+                </div>
+                <div style="margin-top:18px;">
+                    <b>General Enquirers</b><br>
+                    Got a general question?<br> 
+                    Please use this Contact Form to reach out to us.<br>
+                </div>
+                <div style="margin-top:18px;">
+                    <b>Feedback</b><br>
+                    Do you have something to say about<br>
+                    The Guided Meditation Site? Feel free to<br>
+                    give us your feedback via this Contact Form.
+                </div>
+                <div style="margin-top:18px;">
+                    <b>Opening Time</b><br>
+                    Monday - Sunday<br>
+                    9.00 AM To 9.00PM
+                </div>
+            </div>
+            <!-- Right side: Contact Form -->
+            <div style="flex:1; min-width:280px;">
+                <form method="POST" action="/contact" autocomplete="off" style="max-width:350px; margin:0 auto;">
+                    <input type="text" name="name" placeholder="Name" required
+                        style="width:100%; margin-bottom:12px; padding:8px 10px; border:2px solid #6a4c65; border-radius:7px; font-size:1rem;">
+                    <input type="text" name="mobile" placeholder="Mobile No" required
+                        style="width:100%; margin-bottom:12px; padding:8px 10px; border:2px solid #6a4c65; border-radius:7px; font-size:1rem;">
+                    <input type="email" name="email" placeholder="E-Mail" required
+                        style="width:100%; margin-bottom:12px; padding:8px 10px; border:2px solid #6a4c65; border-radius:7px; font-size:1rem;">
+                    <textarea name="message" placeholder="Message" rows="4" required
+                        style="width:100%; margin-bottom:14px; padding:8px 10px; border:2px solid #6a4c65; border-radius:7px; font-size:1rem;"></textarea>
+                    <div style="display:flex; align-items:center; gap:10px; margin-bottom:18px;">
+                        <input type="checkbox" name="robot" required>
+                        <label for="robot" style="font-size:0.97rem;">I am Not Robot</label>
+                        
+                    </div>
+                    <button type="submit" style="width:100%; background:#6a2365; color:#fff; padding:11px; border:none; border-radius:8px; font-size:1.13rem; font-weight:bold; cursor:pointer;">
+                        Contact Us
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

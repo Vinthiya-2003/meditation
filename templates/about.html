@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}About DEE PLUS{% endblock %}
+{% block content %}
+
+<div style="background:#faecec; padding:38px 0;">
+    <h2 style="color:purple; text-align:center; margin-bottom:34px;">About DEE PLUS</h2>
+    <div style="max-width:830px; margin:0 auto;">
+        <div style="display:flex; flex-wrap:wrap; gap:36px;">
+            <!-- Mission Image & Text -->
+            <div style="flex:1; min-width:180px;">
+                <img src="{{ url_for('static', filename='image/mission.jpg') }}" alt="Our Mission" 
+                     style="width:165px; border-radius:12px; margin-bottom:10px;">
+                <div><b>Our Mission</b></div>
+                <div style="font-size:1.04rem;">Our mission is to provide a valuable resource of information and downloads to people who want to evolve mentally, emotionally and spiritually, and to help people become healthier, happier and more peaceful.</div>
+            </div>
+            <!-- Who we are, What we do, How we do it -->
+            <div style="flex:2; min-width:350px;">
+                <div style="display:flex; align-items:center; margin-bottom:22px;">
+                    <div style="flex:1;">
+                        <b>Who we are</b><br>
+                        <span style="font-size:1.03rem;">
+                        Think of DEE PLUS as your lifelong guide to better mental health. We’re here for you whenever you need us, wherever you are, helping you get through tough times and find joy in every day.
+                        </span>
+                    </div>
+                    <img src="{{ url_for('static', filename='image/meditation.jpg') }}" alt="Who we are" style="width:66px; height:66px; border-radius:50%; margin-left:22px; object-fit:cover;">
+                </div>
+                <div style="display:flex; align-items:center; margin-bottom:22px;">
+                    <div style="flex:1;">
+                        <b>What we do</b><br>
+                        <span style="font-size:1.03rem;">
+                        Through evidence-based meditation and mindfulness tools, mental health coaching, therapy, psychiatry, Headspace helps you create life-changing habits to support your mental health and find a healthier, happier you.
+                        </span>
+                    </div>
+                    <img src="{{ url_for('static', filename='image/ms.jpg') }}" alt="What we do" style="width:66px; height:66px; border-radius:50%; margin-left:22px; object-fit:cover;">
+                </div>
+                <div style="display:flex; align-items:center;">
+                    <div style="flex:1;">
+                        <b>How we do it</b><br>
+                        <span style="font-size:1.03rem;">
+                        Our four values inform our decisions and how we operate day-to-day: put members first; bring a beginner’s mind; seek truth, speak truth; embrace ownership
+                        </span>
+                    </div>
+                    <img src="{{ url_for('static', filename='image/my.jpg') }}" alt="How we do it" style="width:66px; height:66px; border-radius:50%; margin-left:22px; object-fit:cover;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Teachers Section -->
+        <h2 style="text-align:center; margin-top:44px; color:#6a4c65;">Meet DEE PLUS Teachers</h2>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:18px; margin-top:22px;">
+            <!-- Teacher 1 -->
+            <div style="background:#fff; box-shadow:0 2px 10px #eee; border-radius:18px; width:170px; padding:18px 10px; text-align:center;">
+                <img src="{{ url_for('static', filename='image/team1.jpg') }}"  alt="Kessonga" style="width:70px; height:70px; border-radius:12px; object-fit:cover; margin-bottom:10px;">
+                <div style="font-weight:bold;">Kessonga</div>
+                <div style="font-size:0.99rem;">Kessonga is a meditation teacher, therapist, and has worked with populations of all ages and backgrounds.</div>
+            </div>
+            <!-- Teacher 2 -->
+            <div style="background:#fff; box-shadow:0 2px 10px #eee; border-radius:18px; width:170px; padding:18px 10px; text-align:center;">
+                 <img src="{{ url_for('static', filename='image/team2.jpg') }}"  alt="Andy" style="width:70px; height:70px; border-radius:12px; object-fit:cover; margin-bottom:10px;">
+                <div style="font-weight:bold;">Andy</div>
+                <div style="font-size:0.99rem;">A former Buddhist monk and co-founder of the DEE PLUS app, Andy has guided people in meditation over 20 years.</div>
+            </div>
+            <!-- Teacher 3 -->
+            <div style="background:#fff; box-shadow:0 2px 10px #eee; border-radius:18px; width:170px; padding:18px 10px; text-align:center;">
+                <img src="{{ url_for('static', filename='image/team3.jpg') }}"  alt="Eve" style="width:70px; height:70px; border-radius:12px; object-fit:cover; margin-bottom:10px;">
+                <div style="font-weight:bold;">Eve</div>
+                <div style="font-size:0.99rem;">Eve has been with DEE PLUS since the beginning, teaching and overseeing our meditation curriculum.</div>
+            </div>
+            <!-- Teacher 4 -->
+            <div style="background:#fff; box-shadow:0 2px 10px #eee; border-radius:18px; width:170px; padding:18px 10px; text-align:center;">
+                 <img src="{{ url_for('static', filename='image/team4.jpg') }}"  alt="Dora" style="width:70px; height:70px; border-radius:12px; object-fit:cover; margin-bottom:10px;">
+                <div style="font-weight:bold;">Dora</div>
+                <div style="font-size:0.99rem;">Dora is a meditation teacher and former psychiatrist who shares healing power and compassion.</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

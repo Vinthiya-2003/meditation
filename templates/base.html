@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DEE PLUS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #E7FFC9; }
+        .deeplus-navbar, .deeplus-footer {
+            background: #A78CC1;
+            border-radius: 25px;
+        }
+        .logo-text {
+            font-family: 'Arial Black', Arial, sans-serif;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        .plus-style {
+            font-family: 'Arial Black', Arial, sans-serif;
+            font-size: 1.6rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg deeplus-navbar mt-2 mx-3 px-4 py-2">
+        <div class="container-fluid">
+            <a class="navbar-brand logo-text text-white me-4" href="#">
+                DEE<br><span class="plus-style">PLUS</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="{{url_for('home')}}">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="{{url_for('therapy')}}">Therapy</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="{{url_for('about')}}">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="{{url_for('meditation')}}">Meditation</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="{{url_for('contact')}}">Contact Us</a></li>
+                </ul>
+                <div class="d-flex">
+                    <a href="#" class="btn btn-link text-white"><i class="bi bi-search"></i></a>
+                    <a href="#" class="btn btn-link text-white"><i class="bi bi-person"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container my-5">
+        {% block content %}
+        <!-- Page specific content goes here -->
+        {% endblock %}
+    </div>
+
+    <!-- Footer -->
+    <footer class="deeplus-footer px-4 py-4 mx-3 mb-2">
+        <div class="row text-white">
+            <div class="col-md-3">
+                <div class="logo-text">DEE<br><span class="plus-style">PLUS</span></div>
+                <ul class="list-unstyled mt-3">
+                    <li>Home</li>
+                    <li>Happiness Week</li>
+                    <li>About Us</li>
+                    <li>Contact Us</li>
+                    <li>Course</li>
+                    <li>Meditation</li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h6>Quick links</h6>
+                <ul class="list-unstyled mt-3">
+                    <li>FAQ</li>
+                    <li>Terms & Conditions</li>
+                    <li>Help Center</li>
+                    <li>Partnership</li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h6>Opening Time</h6>
+                <ul class="list-unstyled mt-3">
+                    <li>Monday - Sunday</li>
+                    <li>9.00 AM To 9.00 PM</li>
+                </ul>
+                <img src="{{ url_for('static', filename='image/meditation.jpg') }}" alt="meditation" style="width:40px;">
+            </div>
+            <div class="col-md-3">
+                <h6>Contact:</h6>
+                <ul class="list-unstyled mt-3">
+                    <li>6, Hethendran Street,</li>
+                    <li>Kongu Nagar, Karur -26</li>
+                    <li>+9532 32556</li>
+                    <li>deepluswell@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}Popular Meditations{% endblock %}
+{% block content %}
+
+<div style="background:#faecec; padding:38px 0;">
+    <h2 style="color:purple; text-align:center; margin-bottom:32px;">Discover popular meditations.</h2>
+    <div style="max-width:650px; margin:0 auto;">
+
+        <!-- Meditation Card 1 -->
+        <div style="background:#fff; border-radius:20px; padding:22px 24px; box-shadow:0 2px 8px #f0f0f0; display:flex; margin-bottom:26px; gap:22px;">
+            <img src="{{ url_for('static', filename='image/team2.jpg') }}" alt="Pascal" style="width:80px; height:80px; border-radius:16px; object-fit:cover;">
+            <div style="flex:1;">
+                <div style="font-size:1rem; color:#6a4c65; margin-bottom:2px;">Pascal Auclair</div>
+                <div style="font-size:1.19rem; font-weight:bold;">Rediscover the Familiar</div>
+                <div style="margin:3px 0 8px 0; font-size:1.02rem;">This is the first time you’ve ever been here, now. Pascal invites you to discover the vivid and mysterious experience of this new moment.</div>
+                <div style="display:flex; align-items:center; gap:14px; margin-top:11px;">
+                    <span>0:00</span>
+                    <input type="range" min="0" max="5" value="0" style="flex:1;">
+                    <span>5:00</span>
+                </div>
+            </div>
+        </div>
+        <!-- Meditation Card 2 -->
+        <div style="background:#fff; border-radius:20px; padding:22px 24px; box-shadow:0 2px 8px #f0f0f0; display:flex; margin-bottom:26px; gap:22px;">
+           <img src="{{ url_for('static', filename='image/team1.jpg') }}" alt="Alexis" style="width:80px; height:80px; border-radius:16px; object-fit:cover;">
+            <div style="flex:1;">
+                <div style="font-size:1rem; color:#6a4c65; margin-bottom:2px;">Alexis Santos</div>
+                <div style="font-size:1.19rem; font-weight:bold;">Natural mindful walking meditation</div>
+                <div style="margin:3px 0 8px 0; font-size:1.02rem;">Taking a relaxed walk mindfully will soothe the nervous system, get you outside, and can refresh you mentally when you’re feeling low or off.</div>
+                <div style="display:flex; align-items:center; gap:14px; margin-top:11px;">
+                    <span>0:00</span>
+                    <input type="range" min="0" max="12" value="0" style="flex:1;">
+                    <span>12:00</span>
+                </div>
+            </div>
+        </div>
+        <!-- Meditation Card 3 -->
+        <div style="background:#fff; border-radius:20px; padding:22px 24px; box-shadow:0 2px 8px #f0f0f0; display:flex; margin-bottom:26px; gap:22px;">
+            <img src="{{ url_for('static', filename='image/team3.jpg') }}" alt="Sharon" style="width:80px; height:80px; border-radius:16px; object-fit:cover;">
+            <div style="flex:1;">
+                <div style="font-size:1rem; color:#6a4c65; margin-bottom:2px;">Sharon Salzberg</div>
+                <div style="font-size:1.19rem; font-weight:bold;">Being with Big Emotions</div>
+                <div style="margin:3px 0 8px 0; font-size:1.02rem;">Bring an open minded curiosity to your big emotions and get to know yourself more fully, developing resilience to deal with all the feels.</div>
+                <div style="display:flex; align-items:center; gap:14px; margin-top:11px;">
+                    <span>0:00</span>
+                    <input type="range" min="0" max="10" value="0" style="flex:1;">
+                    <span>9:50</span>
+                </div>
+            </div>
+        </div>
+        <!-- Meditation Card 4 -->
+        <div style="background:#fff; border-radius:20px; padding:22px 24px; box-shadow:0 2px 8px #f0f0f0; display:flex; margin-bottom:26px; gap:22px;">
+            <img src="{{ url_for('static', filename='image/team2.jpg') }}" alt="Joseph" style="width:80px; height:80px; border-radius:16px; object-fit:cover;">
+            <div style="flex:1;">
+                <div style="font-size:1rem; color:#6a4c65; margin-bottom:2px;">Joseph Goldstein</div>
+                <div style="font-size:1.19rem; font-weight:bold;">Balanced Compassion</div>
+                <div style="margin:3px 0 8px 0; font-size:1.02rem;">We're living in challenging times. Try practicing balance, letting you open to the suffering of the world without becoming overwhelmed.</div>
+                <div style="display:flex; align-items:center; gap:14px; margin-top:11px;">
+                    <span>0:00</span>
+                    <input type="range" min="0" max="7" value="0" style="flex:1;">
+                    <span>7:00</span>
+                </div>
+            </div>
+        </div>
+        <!-- Meditation Card 5 -->
+        <div style="background:#fff; border-radius:20px; padding:22px 24px; box-shadow:0 2px 8px #f0f0f0; display:flex; margin-bottom:26px; gap:22px;">
+           <img src="{{ url_for('static', filename='image/team1.jpg') }}"alt="Sebene" style="width:80px; height:80px; border-radius:16px; object-fit:cover;">
+            <div style="flex:1;">
+                <div style="font-size:1rem; color:#6a4c65; margin-bottom:2px;">Sebene Selassie</div>
+                <div style="font-size:1.19rem; font-weight:bold;">Self-kindness for stress</div>
+                <div style="margin:3px 0 8px 0; font-size:1.02rem;">Showing self compassion to ourselves in hard times bolsters our resilience, so we can learn from setbacks rather than getting stuck in rumination.</div>
+                <div style="display:flex; align-items:center; gap:14px; margin-top:11px;">
+                    <span>0:00</span>
+                    <input type="range" min="0" max="13" value="0" style="flex:1;">
+                    <span>12:09</span>
+                </div>
+            </div>
+        </div>
+        <!-- Free Trial Button -->
+        <div style="text-align:center; margin-top:28px;">
+            <a href="/signup" style="text-decoration:none;">
+                <button style="background:#212a25; color:#fff; font-size:1.12rem; border-radius:7px; padding:12px 28px; border:none; cursor:pointer; font-weight:bold;">
+                    Get 14 Days Free Trial
+                </button>
+            </a>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

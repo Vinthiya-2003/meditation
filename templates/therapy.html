@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}DEE PLUS Therapy{% endblock %}
+{% block content %}
+
+<div style="background:#faecec; padding:40px 0;">
+    <div style="max-width:820px; margin:0 auto;">
+
+        <!-- Title and Description -->
+        <h2 style="color:purple; text-align:center; margin-bottom:18px;">DEE PLUS Therapy</h2>
+        <div style="display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:center; gap:40px;">
+            <div style="flex:2; min-width:310px; font-size:1.07rem; text-align:center;">
+                Therapy is a process where a person works with a trained professional to explore thoughts, feelings, and behaviors in order to improve mental health, cope with challenges, and promote personal growth.<br>
+                It can include talking, practicing new skills, or using specific techniques to heal, understand oneself better, or manage life more effectively.
+            </div>
+            <img src="{{ url_for('static', filename='image/main.png') }}" alt="Therapy Main" 
+                 style="flex:1; min-width:210px; width:250px; height:170px; object-fit:cover; border-radius:16px;">
+        </div>
+
+        <!-- Our Services -->
+        <h2 style="color:purple; text-align:center; margin-top:42px; margin-bottom:28px;">Our Services</h2>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:36px;">
+            <!-- Individual Therapy -->
+            <div style="width:190px; text-align:center;">
+                <img src="{{ url_for('static', filename='image/t1.jpg') }}" alt="Individual Therapy"
+                     style="width:100%; height:125px; object-fit:cover; border-radius:18px 18px 18px 18px; box-shadow:2px 2px 0 #b65d7c;">
+                <div style="margin-top:10px; font-weight:bold;">Individual Therapy</div>
+            </div>
+            <!-- Couple Therapy -->
+            <div style="width:190px; text-align:center;">
+                <img src="{{ url_for('static', filename='image/t2.jpeg') }}" alt="Couple Therapy"
+                     style="width:100%; height:125px; object-fit:cover; border-radius:18px; box-shadow:2px 2px 0 #b65d7c;">
+                <div style="margin-top:10px; font-weight:bold;">Couple Therapy</div>
+            </div>
+            <!-- Family Therapy (Make it a link) -->
+            <a href="{{ url_for('family_therapy') }}" style="text-decoration:none; color:inherit;">
+                <div style="width:190px; text-align:center; cursor:pointer;">
+                    <img src="{{ url_for('static', filename='image/t3.jpg') }}" alt="Family Therapy"
+                         style="width:100%; height:125px; object-fit:cover; border-radius:18px; box-shadow:2px 2px 0 #b65d7c;">
+                    <div style="margin-top:10px; font-weight:bold;">Family Therapy</div>
+                </div>
+            </a>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:36px; margin-top:32px;">
+            <!-- Group Therapy -->
+            <div style="width:190px; text-align:center;">
+                <img src="{{ url_for('static', filename='image/t4.jpg') }}" alt="Group Therapy"
+                     style="width:100%; height:125px; object-fit:cover; border-radius:18px; box-shadow:2px 2px 0 #b65d7c;">
+                <div style="margin-top:10px; font-weight:bold;">Group Therapy</div>
+            </div>
+            <!-- Online Therapy -->
+            <div style="width:190px; text-align:center;">
+                <img src="{{ url_for('static', filename='image/t5.jpg') }}" alt="Online Therapy"
+                     style="width:100%; height:125px; object-fit:cover; border-radius:18px; box-shadow:2px 2px 0 #b65d7c;">
+                <div style="margin-top:10px; font-weight:bold;">Online Therapy</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

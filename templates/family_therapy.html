@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}Family Therapy{% endblock %}
+{% block content %}
+    <h1 class="text-center mb-2">Family Therapy</h1>
+    <p class="text-center mb-4">
+        Family issues can be one of the biggest mental health stressors in a person's life.<br>
+        Seeking help through family therapy can be an important step toward healing for you and your loved ones.
+    </p>
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+            <div class="card">
+                <img src="{{ url_for('static', filename='image/t3.jpg') }}" class="card-img-top" alt="Therapy 1">
+                <div class="card-body">
+                    <h5 class="card-title">Understanding 'Family Of Origin' Work in Therapy</h5>
+                    <a href="#" class="btn btn-custom">I Get This</a>
+                    <div class="reviewed mt-2">Medically reviewed By Rotary- LCP</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card">
+                <img src="{{ url_for('static', filename='image/f2.jpg') }}" class="card-img-top" alt="Therapy 2">
+                <div class="card-body">
+                    <h5 class="card-title">How structural Family Therapy Works</h5>
+                    <a href="#" class="btn btn-custom">I Get This</a>
+                    <div class="reviewed mt-2">Medically reviewed By Carno- MD</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card">
+                 <img src="{{ url_for('static', filename='image/f3.jpg') }}" class="card-img-top" alt="Therapy 3">
+                <div class="card-body">
+                    <h5 class="card-title">What to Know About Internal Family System (IFS) Therapy</h5>
+                    <a href="#" class="btn btn-custom">I Get This</a>
+                    <div class="reviewed mt-2">Medically reviewed By Rotary- MD</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card">
+                 <img src="{{ url_for('static', filename='image/f4.jpg') }}" class="card-img-top" alt="Therapy 4">
+                <div class="card-body">
+                    <h5 class="card-title">What Is Filial Therapy?</h5>
+                    <a href="#" class="btn btn-custom">I Get This</a>
+                    <div class="reviewed mt-2">Medically reviewed By Rotary- LCP</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="card">
+                 <img src="{{ url_for('static', filename='image/f5.jpg') }}" class="card-img-top" alt="Therapy 5">
+                <div class="card-body">
+                    <h5 class="card-title">Parent - Child Interaction Therapy</h5>
+                    <a href="#" class="btn btn-custom">I Get This</a>
+                    <div class="reviewed mt-2">Medically reviewed By Rotary- LCP</div>
+                </div>
+            </div>
+        </div>
+        <!-- Last Card: Link to Next Page -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card">
+                 <img src="{{ url_for('static', filename='image/f6.jpg') }}" class="card-img-top" alt="Therapy 6">
+                <div class="card-body">
+                    <h5 class="card-title">How to Mentally Prepare For Motherhood, According to Parenting Coach</h5>
+                    <a href="{{ url_for('form') }}" class="btn btn-custom">I Get This</a>
+                    <div class="reviewed mt-2">Medically reviewed By Rotary- LCP</div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
